@@ -45,7 +45,7 @@ Desarrollar un aplicativo web de gestión de ventas para la tienda electro Star 
 
 # Diagrama de Casos de Uso
 
-
+![https://postimg.cc/CR1km76J](https://i.postimg.cc/Hk0zWP0G/casos-de-uso.jpg)
 
 # Diagrama Global
 
