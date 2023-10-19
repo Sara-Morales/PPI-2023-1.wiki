@@ -37,7 +37,7 @@ Desarrollar un aplicativo web de gestión de ventas para la tienda electro Star 
 
 # Diagrama de Arquitectura
 
-![https://postimg.cc/3WNFRLn7](https://i.postimg.cc/RCQsgyt3/imagen-2023-10-19-153432277.png)
+![https://postimg.cc/Vrr2PXZc](https://i.postimg.cc/50nJv3wj/Diagramade-Arquitectura.jpg)
 
 # Diagrama de Contexto
 
